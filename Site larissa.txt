@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viana de Paula Psicologia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Reset e fontes */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { background: #F5F5F5; color: #333; line-height: 1.6; }
+
+    /* Botões */
+    .btn { background-color: #F28C8C; color: #fff; padding: 12px 24px; border: none; border-radius: 8px; cursor: pointer; text-decoration: none; font-weight: 600; }
+    .btn:hover { opacity: 0.9; }
+
+    /* Container */
+    .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+
+    /* Hero */
+    .hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 80px 20px; background: #A3D2CA; color: #fff; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 20px; }
+    .hero p { font-size: 1.2rem; margin-bottom: 30px; }
+
+    /* Sobre */
+    .sobre { display: flex; flex-wrap: wrap; align-items: center; padding: 60px 0; background: #fff; }
+    .sobre img { max-width: 400px; width: 100%; border-radius: 12px; margin-right: 40px; }
+    .sobre-texto { flex: 1; }
+    .sobre-texto h2 { font-size: 2rem; margin-bottom: 20px; }
+    .sobre-texto p { font-size: 1.1rem; }
+
+    /* Serviços */
+    .servicos { padding: 60px 0; text-align: center; }
+    .servicos h2 { font-size: 2rem; margin-bottom: 40px; }
+    .servicos-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .card { background: #C6EBC5; border-radius: 12px; padding: 30px; flex: 1 1 250px; max-width: 300px; }
+    .card h3 { margin-bottom: 15px; font-size: 1.2rem; }
+
+    /* Depoimentos */
+    .depoimentos { padding: 60px 20px; background: #fff; text-align: center; }
+    .depoimentos h2 { font-size: 2rem; margin-bottom: 40px; }
+    .depoimentos-card { background: #A3D2CA; color: #fff; padding: 20px; border-radius: 12px; margin-bottom: 20px; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .depoimentos-card p { font-style: italic; margin-bottom: 10px; }
+    .depoimentos-card span { font-weight: 600; }
+
+    /* Agendamento */
+    .agendamento { padding: 60px 20px; background: #C6EBC5; text-align: center; }
+    .agendamento h2 { font-size: 2rem; margin-bottom: 20px; }
+    .agendamento p { margin-bottom: 30px; font-size: 1.1rem; }
+    form { display: flex; flex-direction: column; align-items: center; gap: 15px; max-width: 500px; margin: 0 auto; }
+    form input, form textarea { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #ccc; }
+    form textarea { resize: vertical; min-height: 100px; }
+
+    /* Rodapé */
+    footer { padding: 40px 20px; text-align: center; background: #333; color: #fff; }
+    footer a { color: #F28C8C; text-decoration: none; }
+    footer p { margin-top: 10px; font-size: 0.9rem; }
+
+    /* Responsivo */
+    @media (max-width: 768px) {
+      .sobre { flex-direction: column; text-align: center; }
+      .sobre img { margin-right: 0; margin-bottom: 20px; }
+      .servicos-cards { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Acolhimento e cuidado psicológico, sem sair de casa</h1>
+    <p>Atendimento online humanizado com a psicóloga Larissa Viana de Paula. Encontre equilíbrio emocional e bem-estar.</p>
+    <a href="#agendamento" class="btn">Agende sua consulta agora</a>
+  </section>
+
+  <!-- Sobre -->
+  <section class="sobre container">
+    <img src="https://via.placeholder.com/400x400.png?text=Psicóloga+Larissa" alt="Larissa Viana de Paula">
+    <div class="sobre-texto">
+      <h2>Sobre a Psicóloga</h2>
+      <p>Larissa Viana de Paula é psicóloga especializada em ansiedades, depressão, desenvolvimento emocional e autoconhecimento. Com atendimento online humanizado, ela ajuda cada paciente a encontrar equilíbrio e bem-estar, respeitando seu tempo e individualidade.</p>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section class="servicos container">
+    <h2>Nossos serviços</h2>
+    <div class="servicos-cards">
+      <div class="card">
+        <h3>Individual</h3>
+        <p>Atendimento personalizado para adultos e adolescentes.</p>
+      </div>
+      <div class="card">
+        <h3>Casal / Relacionamentos</h3>
+        <p>Apoio para melhorar comunicação e conexão entre parceiros.</p>
+      </div>
+      <div class="card">
+        <h3>Grupo</h3>
+        <p>Sessões para ansiedade, autoestima e desenvolvimento emocional.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section class="depoimentos">
+    <h2>O que nossos pacientes dizem</h2>
+    <div class="depoimentos-card">
+      <p>“A Larissa me ajudou a lidar com minha ansiedade de forma prática e acolhedora. Sinto que finalmente estou no caminho do equilíbrio emocional.”</p>
+      <span>Ana S., 28 anos</span>
+    </div>
+    <div class="depoimentos-card">
+      <p>“O atendimento online é super prático e me sinto muito segura em cada sessão. Recomendo para quem busca apoio psicológico de qualidade.”</p>
+      <span>Carlos M., 35 anos</span>
+    </div>
+    <div class="depoimentos-card">
+      <p>“As sessões com a Larissa me ajudaram a melhorar minha autoestima e meus relacionamentos. Sinto que estou mais confiante e tranquilo no dia a dia.”</p>
+      <span>Beatriz R., 31 anos</span>
+    </div>
+    <div class="depoimentos-card">
+      <p>“O suporte recebido durante o processo foi incrível. A abordagem humanizada fez toda a diferença para mim.”</p>
+      <span>Juliano T., 40 anos</span>
+    </div>
+  </section>
+
+  <!-- Agendamento -->
+  <section class="agendamento" id="agendamento">
+    <h2>Agende sua consulta</h2>
+    <p>Preencha o formulário abaixo ou entre em contato pelo WhatsApp para marcar sua sessão online.</p>
+    <form>
+      <input type="text" placeholder="Nome" required>
+      <input type="email" placeholder="E-mail" required>
+      <input type="tel" placeholder="Telefone" required>
+      <input type="date" placeholder="Data preferida" required>
+      <textarea placeholder="Mensagem adicional"></textarea>
+      <button type="submit" class="btn">Agendar consulta</button>
+    </form>
+    <p style="margin-top:20px;"><a href="https://wa.me/SEUNUMERO" class="btn">Fale conosco pelo WhatsApp</a></p>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>Viana de Paula Psicologia &copy; 2025</p>
+    <p>E-mail: contato@vianadepaula.com | WhatsApp: <a href="https://wa.me/SEUNUMERO">Clique aqui</a></p>
+    <p>Seus dados estão seguros e protegidos conforme a LGPD.</p>
+  </footer>
+
+</body>
+</html>
